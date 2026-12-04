@@ -31,4 +31,22 @@
       "sha256_cert_fingerprints": ["C8:DB:AD:33:99:DA:81:FF:2F:EF:83:B1:88:2F:C8:8A:59:32:5E:6E:7C:09:60:25:53:69:83:41:2D:4F:FF:75"]
     }
   }
+
+,
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "in.murugesanjodhidam.deskmaster",
+      "sha256_cert_fingerprints": ["F2:7A:6C:1A:95:D3:D5:4B:1D:2D:8A:85:31:05:D4:91:A9:86:F9:C4:71:AF:29:D5:6D:02:04:7A:12:66:0D:3E"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.karan812291_witch.twa",
+      "sha256_cert_fingerprints": ["75:80:D5:32:E0:69:A9:A8:E0:56:B6:42:9D:E0:86:7D:A4:C4:DB:45:D5:50:7F:9A:EC:D2:EE:C2:A7:86:EC:B9"]
+    }
+  }
 ]
